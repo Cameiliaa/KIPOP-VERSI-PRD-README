@@ -1,0 +1,6 @@
+{
+  "name": "K-POP DLH Kota Malang — Lapor Pohon Berisiko",
+  "description": "Portal pemetaan pohon dan layanan pengaduan pohon berisiko terintegrasi Bidang RTH — Dinas Lingkungan Hidup (DLH) Kota Malang.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
